@@ -1,0 +1,13 @@
+# 环境变量（含敏感信息，仅保留 .env.example 模板）
+.env
+
+# Python 运行时
+__pycache__/
+*.pyc
+*.pyo
+
+# 临时上传文件
+temp/
+
+# 离线依赖包（使用 requirements.txt 在线安装）
+wheels/
